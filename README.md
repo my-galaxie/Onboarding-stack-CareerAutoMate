@@ -55,3 +55,4 @@ sam deploy --guided
 - **401 Unauthorized**: Ensure your token is fresh and from Supabase (not a custom signed token).
 - **Invalid Audience**: Ensure the token has `"aud": "authenticated"`.
 - **500 Internal Server Error**: Check Lambda environment variables in AWS Console.
+# Onboarding-stack-CareerAutoMate
